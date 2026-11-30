@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>US on Mike&#39;s Blog</title>
-    <link>http://localhost:1313/tags/us/</link>
+    <link>https://mikeogilvy.github.io/tags/us/</link>
     <description>Recent content in US on Mike&#39;s Blog</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
     <lastBuildDate>Sun, 18 Oct 2026 02:24:29 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/us/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://mikeogilvy.github.io/tags/us/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mike Ogilvy 美国行</title>
-      <link>http://localhost:1313/posts/lifeinusa/part1/</link>
+      <link>https://mikeogilvy.github.io/posts/lifeinusa/part1/</link>
       <pubDate>Sun, 18 Oct 2026 02:24:29 +0800</pubDate>
-      <guid>http://localhost:1313/posts/lifeinusa/part1/</guid>
+      <guid>https://mikeogilvy.github.io/posts/lifeinusa/part1/</guid>
       <description>&lt;h1 id=&#34;mike-ogilvy-美国行&#34;&gt;Mike Ogilvy 美国行&lt;/h1&gt;
 &lt;h2 id=&#34;pvg--sfo&#34;&gt;PVG 🛫 SFO&lt;/h2&gt;
 &lt;h2 id=&#34;berkeley-and-uc-berkeley&#34;&gt;Berkeley and UC berkeley&lt;/h2&gt;
@@ -86,6 +86,7 @@
   &lt;/figure&gt;
 &lt;/div&gt;
 &lt;h2 id=&#34;san-jose&#34;&gt;San Jose&lt;/h2&gt;
+&lt;h3 id=&#34;tech-company&#34;&gt;Tech Company&lt;/h3&gt;
 &lt;p&gt;虽然贵为首府，San Jose没有我刻板印象中高楼耸立的大城市的感觉。乘坐有轨电车穿梭在市区里（人生第一次乘坐有轨电车🚋），感觉整个城市冷冷清清（也有可能是周末的原因）。&lt;/p&gt;</description>
     </item>
   </channel>

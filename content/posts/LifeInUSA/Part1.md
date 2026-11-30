@@ -165,6 +165,10 @@ Google Store里面有不少Google的周边，马克杯和帆布袋都不错。Go
   </figure>
 </div>
 
+## Los Angeles
+### Santa Monica Beach
+### The Griffith Observatory
+### California Science Center
 ## People
 ### 公交车司机
 ### 神秘人
